@@ -1,0 +1,1 @@
+const header=document.querySelector('#header');function handleHeaderScroll(){if(window.scrollY>20){header.classList.add('is-scrolled')}else{header.classList.remove('is-scrolled')}}window.addEventListener('scroll',handleHeaderScroll);handleHeaderScroll();
